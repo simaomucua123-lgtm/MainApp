@@ -1,48 +1,98 @@
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MainApp - Gestão e Publicação de Conteúdo</title>
-    <style>
-        body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 40px 20px; color: #1f2937; }
-        header { border-bottom: 1px solid #e5e7eb; padding-bottom: 20px; margin-bottom: 30px; }
-        h1 { color: #111827; margin: 0; }
-        .badge { display: inline-block; background: #eff6ff; color: #1d4ed8; padding: 4px 12px; border-radius: 999px; font-size: 0.875rem; font-weight: 500; margin-top: 8px; }
-        .features { display: grid; gap: 20px; margin: 30px 0; }
-        .card { background: #f9fafb; padding: 20px; border-radius: 8px; border: 1px solid #e5e7eb; }
-        footer { margin-top: 50px; padding-top: 20px; border-top: 1px solid #e5e7eb; font-size: 0.875rem; color: #6b7280; }
-        footer a { color: #2563eb; text-decoration: none; margin-right: 15px; }
-        footer a:hover { text-decoration: underline; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MainApp — Gestão e Publicação Audiovisual</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: #f8fafc; color: #0f172a; line-height: 1.6; }
+    header { background: #ffffff; border-bottom: 1px solid #e2e8f0; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 1.4rem; font-weight: 700; color: #0f172a; display: flex; align-items: center; gap: 0.5rem; }
+    .badge { font-size: 0.75rem; background: #eff6ff; color: #1d4ed8; padding: 0.2rem 0.6rem; border-radius: 999px; font-weight: 600; }
+    nav a { margin-left: 1.5rem; text-decoration: none; color: #475569; font-size: 0.95rem; font-weight: 500; }
+    nav a:hover { color: #0f172a; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 3rem 1.5rem; }
+    .hero { text-align: center; margin-bottom: 3rem; }
+    .hero h1 { font-size: 2.3rem; margin-bottom: 1rem; }
+    .hero p { color: #475569; max-width: 650px; margin: 0 auto 2rem; font-size: 1.1rem; }
+    .btn-tiktok { background: #000000; color: #ffffff; border: none; padding: 0.85rem 1.75rem; border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; }
+    .btn-tiktok:hover { background: #1e293b; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.5rem; }
+    .card h3 { margin-bottom: 0.5rem; font-size: 1.15rem; }
+    .card p { color: #475569; font-size: 0.95rem; }
+    .login-box { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 2rem; max-width: 450px; margin: 0 auto 3rem; }
+    .login-box h2 { margin-bottom: 1rem; font-size: 1.3rem; }
+    .form-group { margin-bottom: 1rem; }
+    .form-group label { display: block; font-size: 0.9rem; margin-bottom: 0.3rem; color: #334155; }
+    .form-group input { width: 100%; padding: 0.65rem; border: 1px solid #cbd5e1; border-radius: 6px; }
+    .btn-primary { width: 100%; background: #2563eb; color: #ffffff; border: none; padding: 0.75rem; border-radius: 6px; font-weight: 600; cursor: pointer; }
+    footer { border-top: 1px solid #e2e8f0; background: #ffffff; padding: 2rem; text-align: center; color: #64748b; font-size: 0.9rem; }
+    footer a { color: #2563eb; text-decoration: none; margin: 0 0.75rem; }
+  </style>
 </head>
 <body>
-    <header>
-        <h1>MainApp</h1>
-        <span class="badge">Aplicação Desktop Oficial</span>
-    </header>
 
-    <main>
-        <p>O <strong>MainApp</strong> é uma plataforma desktop desenvolvida para centralizar, organizar e publicar conteúdo audiovisual diretamente nas tuas redes sociais de forma rápida e segura.</p>
+  <header>
+    <div class="logo">MainApp <span class="badge">Desktop & Web</span></div>
+    <nav>
+      <a href="#funcionalidades">Funcionalidades</a>
+      <a href="#como-funciona">Como Funciona</a>
+      <a href="#acesso">Aceder à Conta</a>
+      <a href="privacidade.html">Privacidade</a>
+    </nav>
+  </header>
 
-        <div class="features">
-            <div class="card">
-                <h3>Autenticação Segura</h3>
-                <p>Integração oficial via OAuth 2.0, garantindo total privacidade e controlo sobre as permissões concedidas pela tua conta.</p>
-            </div>
-            <div class="card">
-                <h3>Publicação Direta</h3>
-                <p>Envia e gere os teus vídeos diretamente a partir do teu computador sem complicações.</p>
-            </div>
+  <main class="container">
+    <section class="hero">
+      <h1>Centralize e Publique os seus Vídeos no TikTok</h1>
+      <p>O MainApp permite a criadores e equipas de comunicação gerir, agendar e publicar conteúdos audiovisuais diretamente a partir do computador com integração oficial via TikTok API.</p>
+      <a href="#acesso" class="btn-tiktok">Conectar Conta TikTok</a>
+    </section>
+
+    <section id="funcionalidades" class="grid">
+      <div class="card">
+        <h3>Autenticação Oficial OAuth 2.0</h3>
+        <p>Inicie sessão de forma segura utilizando as permissões oficiais do TikTok, sem nunca partilhar a sua palavra-passe com terceiros.</p>
+      </div>
+      <div class="card">
+        <h3>Publicação Direta de Vídeo</h3>
+        <p>Envie ficheiros de vídeo MP4 diretamente do seu ambiente de trabalho para a sua conta TikTok com descrição e definições de privacidade.</p>
+      </div>
+      <div class="card">
+        <h3>Gestão Multi-Plataforma</h3>
+        <p>Organize o calendário de conteúdos e acompanhe o estado de envio de cada publicação num único painel centralizado.</p>
+      </div>
+    </section>
+
+    <section id="acesso" class="login-box">
+      <h2>Acesso ao Painel MainApp</h2>
+      <form onsubmit="event.preventDefault(); alert('Autenticação em curso. Ligue a sua conta TikTok no painel.');">
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="utilizador@exemplo.com" required />
         </div>
-    </main>
+        <div class="form-group">
+          <label for="password">Palavra-passe</label>
+          <input type="password" id="password" placeholder="••••••••" required />
+        </div>
+        <button type="submit" class="btn-primary">Entrar no Sistema</button>
+      </form>
+      <p style="font-size: 0.8rem; color: #64748b; margin-top: 1rem; text-align: center;">
+        Ao continuar, concorda com os nossos <a href="termos.html">Termos de Serviço</a> e <a href="privacidade.html">Política de Privacidade</a>.
+      </p>
+    </section>
+  </main>
 
-    <footer>
-        <p>&copy; 2026 MainApp. Todos os direitos reservados.</p>
-        <p>
-            <a href="/privacy.html">Política de Privacidade</a>
-            <a href="/terms.html">Termos de Serviço</a>
-        </p>
-    </footer>
+  <footer>
+    <p>© 2026 MainApp. Todos os direitos reservados.</p>
+    <p style="margin-top: 0.5rem;">
+      <a href="privacidade.html">Política de Privacidade</a>
+      <a href="termos.html">Termos de Serviço</a>
+      <a href="mailto:simaomucua123@gmail.com">Suporte</a>
+    </p>
+  </footer>
+
 </body>
 </html>
